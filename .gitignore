@@ -1,0 +1,22 @@
+# Configuración sensible (tokens, credenciales)
+config.js
+
+# Contexto de trabajo local
+.context/
+Notas.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+*.swp
+*.swo
